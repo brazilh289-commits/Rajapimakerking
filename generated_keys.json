@@ -1,0 +1,1210 @@
+{
+  "HUNTER-1D-999C-135B0055": {
+    "days": 1,
+    "credits": 999,
+    "claimed": true,
+    "claimed_by": 9174438923,
+    "claimed_at": "2026-12-05 03:42:46",
+    "created_at": "2026-12-05 03:42:33"
+  },
+  "HUNTER-2D-9999C-D69D6AF2": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:43:07"
+  },
+  "HUNTER-2D-9999C-CF9B04AB": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:43:07"
+  },
+  "HUNTER-2D-9999C-0CDCA2AB": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 5859686970,
+    "claimed_at": "2026-12-09 06:01:28",
+    "created_at": "2026-12-05 03:43:07"
+  },
+  "HUNTER-2D-9999C-4C7BB9FD": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:46:55"
+  },
+  "HUNTER-2D-9999C-116E126D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:46:55"
+  },
+  "HUNTER-2D-9999C-F74A3F3D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:46:55"
+  },
+  "HUNTER-2D-9999C-FB86A322": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 03:46:55"
+  },
+  "HUNTER-3D-9999C-E3834ACE": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 1683995608,
+    "claimed_at": "2026-12-05 04:19:34",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-F4416C5D": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-8C53C9B4": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-FC36410D": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:14",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-C63582F7": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-36C0D1C3": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:17",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-985E30B4": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-DC39AD8B": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-50BF1DAA": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:20",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-78A94FE1": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:23",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-E365989C": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-7A508DA1": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-300FC0B1": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-7B23960D": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-86016F50": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-4CB2BB9A": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-E9D7F8CE": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-ADCCB7F2": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-6C1BCFBA": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:26",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-B84F4FEC": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-6B1EC2A0": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:36",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-F79515A9": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-CCB87CC9": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:17:45",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-A5C570C5": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-11E5472A": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-5965B0BC": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-0E9B3B9E": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-32C6FF8F": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-C0654D4E": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-A8EC9DC9": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-AC807B5E": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-EAB8145C": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:03",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-530B7B1F": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:37",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-B5860B05": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-B4B02624": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:19",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-78E74461": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-63439D9B": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:47",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-A7F4BF62": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-586FB9AA": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:23",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-F35EA1C3": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-1304C9C2": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-41B56451": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-4EEB4CBA": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-14C4E3D2": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-32868A1D": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-670C8B8E": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-9629DCAE": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-93EAEE08": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-C45781CD": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6539684372,
+    "claimed_at": "2026-12-05 04:16:28",
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-3D-9999C-BD71B09E": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-05 04:09:22"
+  },
+  "HUNTER-99D-99999C-3B48F795": {
+    "days": 99,
+    "credits": 99999,
+    "claimed": true,
+    "claimed_by": 8506073188,
+    "claimed_at": "2026-12-08 19:19:26",
+    "created_at": "2026-12-08 19:18:32"
+  },
+  "HUNTER-3D-9999C-FAD8AD05": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 7953339859,
+    "claimed_at": "2026-12-08 19:56:31",
+    "created_at": "2026-12-08 19:55:17"
+  },
+  "HUNTER-99D-9999999C-4575C0AB": {
+    "days": 99,
+    "credits": 9999999,
+    "claimed": true,
+    "claimed_by": 8637721314,
+    "claimed_at": "2026-12-09 15:57:11",
+    "created_at": "2026-12-09 14:55:07"
+  },
+  "HUNTER-10D-9999C-318B4656": {
+    "days": 10,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8725619410,
+    "claimed_at": "2026-12-10 15:02:42",
+    "created_at": "2026-12-09 16:56:39"
+  },
+  "HUNTER-7D-999999999C-BE42970A": {
+    "days": 7,
+    "credits": 999999999,
+    "claimed": true,
+    "claimed_by": 8972441131,
+    "claimed_at": "2026-12-09 17:42:25",
+    "created_at": "2026-12-09 17:41:29"
+  },
+  "HUNTER-3D-9999C-FAE58576": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-09 17:59:44"
+  },
+  "HUNTER-2D-9999C-0D5A4F04": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-B8AFE7AE": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-7D7B52FF": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-87F7F9FD": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-DE942E2D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-53BD983B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-3F91A902": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8524509023,
+    "claimed_at": "2026-12-10 10:09:12",
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-F4D8A35D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-5B0D9808": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-6E6B0966": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E80D1F93": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-7BD29D46": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-B91630DA": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-DC25BBC1": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-CFBE106A": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-C1F92BDE": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-AFF3C0EC": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-2AA98298": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-910AA4BB": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-F158F8D0": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-46BC16FE": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-A6116497": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-997AB715": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-C5BB6D3F": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-07D20CF2": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E38AE6DD": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-CFFB992B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E7486BFD": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-84A6CD8C": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-CFBDF76B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-656D31B4": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-225CA4B9": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-0ED4E57D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E8A556F3": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-C453AEE8": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-D97973BF": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-854C029C": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E415B082": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-2E10EC7B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-48C090D9": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-DD48ABE7": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-E54B6A12": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-EBAF7B88": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-BA8E683B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-4F8C7635": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-505B030B": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-0C4541EC": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-813D4E3A": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-81630BE7": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-2D-9999C-B43485A6": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-10 09:32:08"
+  },
+  "HUNTER-99D-9999C-3FA8C598": {
+    "days": 99,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 7259669071,
+    "claimed_at": "2026-12-10 16:10:17",
+    "created_at": "2026-12-10 16:09:30"
+  },
+  "HUNTER-99D-9999C-4F0A6E3D": {
+    "days": 99,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8735251539,
+    "claimed_at": "2026-12-10 16:12:21",
+    "created_at": "2026-12-10 16:09:30"
+  },
+  "HUNTER-10D-9999C-33B98305": {
+    "days": 10,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8637721314,
+    "claimed_at": "2026-12-11 14:47:34",
+    "created_at": "2026-12-11 14:46:50"
+  },
+  "HUNTER-90D-9999C-6BE4583C": {
+    "days": 90,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8637721314,
+    "claimed_at": "2026-12-11 14:51:02",
+    "created_at": "2026-12-11 14:50:45"
+  },
+  "HUNTER-2D-9999C-22F3D28D": {
+    "days": 2,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8356184831,
+    "claimed_at": "2026-12-11 15:54:06",
+    "created_at": "2026-12-11 15:53:22"
+  },
+  "HUNTER-3D-9999C-803729AB": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 7354760255,
+    "claimed_at": "2026-12-12 09:50:38",
+    "created_at": "2026-12-12 09:16:50"
+  },
+  "HUNTER-3D-9999C-82048E4F": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-638A1347": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-D9CAE1E4": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-3D7A0FC7": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-E61EACB1": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-59796E00": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-CCF5D306": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-89A01688": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-13DF777C": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-3D-9999C-F7264F03": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6285833413,
+    "claimed_at": "2026-12-12 17:33:03",
+    "created_at": "2026-12-12 17:29:15"
+  },
+  "HUNTER-99D-9999C-118459EE": {
+    "days": 99,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 7953339859,
+    "claimed_at": "2026-12-13 05:04:14",
+    "created_at": "2026-12-13 05:03:42"
+  },
+  "HUNTER-3D-9999C-11120FD0": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6565593944,
+    "claimed_at": "2026-12-13 11:02:38",
+    "created_at": "2026-12-13 11:01:44"
+  },
+  "HUNTER-3D-9999C-91CE1572": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 9172431376,
+    "claimed_at": "2026-12-13 11:14:27",
+    "created_at": "2026-12-13 11:13:21"
+  },
+  "HUNTER-3D-9999C-892B05B8": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8737091385,
+    "claimed_at": "2026-12-13 16:50:22",
+    "created_at": "2026-12-13 16:42:22"
+  },
+  "HUNTER-7D-9999C-DE8D6717": {
+    "days": 7,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6285833413,
+    "claimed_at": "2026-12-13 18:48:48",
+    "created_at": "2026-12-13 18:48:19"
+  },
+  "HUNTER-3D-9999C-A6AD7729": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8794716905,
+    "claimed_at": "2026-12-13 19:15:33",
+    "created_at": "2026-12-13 19:13:36"
+  },
+  "HUNTER-30D-9999999998C-3DC7B375": {
+    "days": 30,
+    "credits": 9999999998,
+    "claimed": true,
+    "claimed_by": 8342573675,
+    "claimed_at": "2026-12-14 08:01:40",
+    "created_at": "2026-12-14 06:49:15"
+  },
+  "HUNTER-3D-9999C-99378B9A": {
+    "days": 3,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 8342573675,
+    "claimed_at": "2026-12-14 08:01:26",
+    "created_at": "2026-12-14 08:00:53"
+  },
+  "HUNTER-30D-1C-429B3827": {
+    "days": 30,
+    "credits": 1,
+    "claimed": true,
+    "claimed_by": 9084967735,
+    "claimed_at": "2026-12-15 03:10:30",
+    "created_at": "2026-12-15 03:09:54"
+  },
+  "HUNTER-10D-9999C-B7B2A1DA": {
+    "days": 10,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 1497102755,
+    "claimed_at": "2026-12-15 07:19:00",
+    "created_at": "2026-12-15 07:18:45"
+  },
+  "GHOST_878A41D71D454E": {
+    "days": 3,
+    "credits": 9999,
+    "hours": 0,
+    "max_users": 30,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-15 08:27:27"
+  },
+  "GHOST_1208BE7D865042": {
+    "days": 3,
+    "credits": 9999,
+    "hours": 0,
+    "max_users": 30,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-15 08:27:27"
+  },
+  "GHOST_8886C0C8EF2D4B": {
+    "days": 3,
+    "credits": 9999,
+    "hours": 0,
+    "max_users": 30,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-15 08:27:27"
+  },
+  "GHOST_448648FA6F9B48": {
+    "days": 3,
+    "credits": 9999,
+    "hours": 1,
+    "max_users": 10,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-15 08:35:56"
+  },
+  "HUNTER_3A3F54E2F98E43": {
+    "days": 3,
+    "credits": 9999,
+    "hours": 0,
+    "max_users": 1,
+    "claimed": false,
+    "claimed_by": null,
+    "claimed_at": null,
+    "created_at": "2026-12-15 09:01:57"
+  },
+  "HUNTER_3041FB2B0EB340": {
+    "days": 30,
+    "credits": 999999999,
+    "hours": 0,
+    "max_users": 1,
+    "claimed": true,
+    "claimed_by": 7004115693,
+    "claimed_at": "2026-12-15 15:17:10",
+    "created_at": "2026-12-15 15:15:35"
+  },
+  "HUNTER_5E91477CDC5844": {
+    "days": 3,
+    "credits": 999999,
+    "hours": 0,
+    "max_users": 1,
+    "claimed": true,
+    "claimed_by": 8161316996,
+    "claimed_at": "2026-12-15 15:18:43",
+    "created_at": "2026-12-15 15:16:39"
+  },
+  "HUNTER_5829EF2C2AB242": {
+    "days": 99,
+    "credits": 9999,
+    "hours": 0,
+    "max_users": 1,
+    "claimed": true,
+    "claimed_by": 9169802817,
+    "claimed_at": "2026-12-16 11:05:15",
+    "created_at": "2026-12-16 11:04:48"
+  },
+  "HUNTER-99D-9999C-07DDF2DC": {
+    "days": 99,
+    "credits": 9999,
+    "claimed": true,
+    "claimed_by": 6522180483,
+    "claimed_at": "2026-12-27 05:31:32",
+    "created_at": "2026-12-27 05:31:13"
+  }
+}
