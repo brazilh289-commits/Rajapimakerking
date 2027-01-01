@@ -3,7 +3,7 @@ import os
 # ====================== BOT & OWNER CONFIG ======================
 API_ID = 32457847
 API_HASH = "fce5b7ab90f57938a9e7461f45df9ccd"
-BOT_TOKEN = "9076191130:AAHVhN8DTcYSpW1iCj93E37Y_OM57DzHNvw"
+BOT_TOKEN = "9076191130:AAHKLzQBZwDVsSAbUpHL5vD4r0GQSyXteZI"
 BOT_NAME = "❤️‍🩹 𝙃𝙐𝙉𝙏𝙀𝙍 𝙎𝙃𝙊𝙋𝙄𝙁𝙄𝙔 𝘾𝙃𝙀𝘾𝙆𝙀𝙍 V2☠ 💸"
 OWNER_NAME = "⏤͟͟͞͞𝙓 𝘾𝘼𝙍𝘿𝙀𝙍⚡🇵🇸🇮🇳⚡"
 OWNER_USERNAME = "@Hunterxraj4"
