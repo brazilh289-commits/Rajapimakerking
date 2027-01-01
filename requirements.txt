@@ -1,8 +1,5 @@
 aiohttp
 aiofiles
-Flask
-pytz
-requests
-python-telegram-bot
-firebase-admin
-nest-asyncio
+aiosqlite
+telethon
+python bot.py
